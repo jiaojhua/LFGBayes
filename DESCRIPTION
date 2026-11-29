@@ -1,0 +1,13 @@
+Package: LFGBayes
+Type: Package
+Title: Low-Frequency Graph-Laplacian Bayesian Logistic Regression
+Version: 1.0.0
+Author: Who wrote it
+Maintainer: The package maintainer <yourself@somewhere.net>
+Description: More about what it does (maybe more than one line)
+    Use four spaces when indenting paragraphs within the Description.
+License: What license is it under?
+Encoding: UTF-8
+LazyData: true
+Imports: Matrix, RSpectra, pgdraw
+RoxygenNote: 7.3.1
